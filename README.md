@@ -27,10 +27,16 @@ A working port of **iOS 7.1.2 (`11D257`, `iPhone3,1` userspace)** running on the
 3. **Basic Sleep-wake (`backboardd`):** Patch file offset `0x98fa` (`VA 0xa8fa`) from `2a 46` (`mov r2, r5`) to `00 22` (`movs r2, #0`) and re-sign with original entitlements (`ldid -e` / `ldid -S`).
 
 ## Quick Install (from SSH Ramdisk)
-1. Repartition `/dev/rdisk0s1` into 2 HFS+ (`AF00`) partitions: `System` (`2.1 GiB`) and `Data` (`5.3 GiB`).
-2. Format both with `newfs_hfs -s -J`, restore patched iOS 7.1.2 rootfs/data, and set `/etc/fstab` to `disk0s1s1` & `disk0s1s2`.
-3. Copy `kernelcache.n88.patched.img3` to `/System/Library/Caches/com.apple.kernelcaches/kernelcache`.
-4. Boot tethered with `sudo -E ./scripts/pwnboot.sh`, or flash **alloc8** (new bootrom) / **24kpwn** (old bootrom) + patched `iBoot` (`rd=disk0s1s1`) + `DeviceTree.n88ap.img3` to NOR for untethered boot.
+
+- **Please download 2 firmware**
+- **IOS 7.1.2 (11D257) iPhone3,1**
+- **IOS 6.1.6 (10B500) iPhone 2,1**
+Then continue with these steps
+1. Download the repo
+2. Repartition `/dev/rdisk0s1` into 2 HFS+ (`AF00`) partitions: `System` (`2.1 GiB`) and `Data` (`5.3 GiB`).
+3. Format both with `newfs_hfs -s -J`, restore patched iOS 7.1.2 rootfs/data, and set `/etc/fstab` to `disk0s1s1` & `disk0s1s2`.
+4. Copy `kernelcache.n88.patched.img3` to `/System/Library/Caches/com.apple.kernelcaches/kernelcache`.
+5. Boot tethered with `sudo -E ./scripts/pwnboot.sh`, or flash **alloc8** (new bootrom) / **24kpwn** (old bootrom) + patched `iBoot` (`rd=disk0s1s1`) + `DeviceTree.n88ap.img3` to NOR for untethered boot.
 
 ## Untethered Boot
 
