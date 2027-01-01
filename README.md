@@ -88,7 +88,7 @@ Extract `/System/Library/Caches/com.apple.dyld/dyld_shared_cache_armv7` from the
    ```bash
    sudo -E ./scripts/pwnboot.sh
    ```
-2. Verify it reaches the Home Screen, scrolling works, and **Settings → General → About** shows ~5.3 GB capacity (or more if you're have larger capacity).
+2. Verify it reaches the Home Screen, scrolling works, and **Settings → General → About** shows ~5.3 GB capacity (or more if you have larger capacity).
 
 ---
 
