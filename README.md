@@ -1,6 +1,6 @@
 # iOS 7.1.2 (`11D257`) on iPhone 3GS (`iPhone2,1` / `N88AP`)
 
-**🎉Happy New Year 2027🎉** (even though as of time editing this is still 31/12)
+**🎉Happy New Year 2027🎉**
 
 I'm really trying to improve this mod cause this is my first large-scale projects and really looking forward to improve this legacy IOS
 
